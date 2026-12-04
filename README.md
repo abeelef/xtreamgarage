@@ -33,16 +33,16 @@ Los estilos de Tailwind están compilados en `assets/utilities.css`; ejecutar `n
 
 ## Imágenes pendientes de aportar
 
-Todas deben ser WebP. No es necesario volver a aportar los archivos del inventario siguiente. Los comparadores necesitan ambas fotos del mismo coche y encuadre.
+Para que aparezcan en la web, guarda las cuatro imágenes en estas rutas exactas desde la raíz del proyecto. No hace falta cambiar el HTML ni ejecutar ninguna compilación: el comparador y la galería del servicio cargan automáticamente los archivos cuando existen.
 
-| Ruta exacta | Contenido |
-|---|---|
-| `img/antesdespues/antesVinilo.webp` | Vehículo antes de vinilar |
-| `img/antesdespues/despuesVinilo.webp` | El mismo vehículo vinilado |
-| `img/vinilado-1.webp` | Foto principal de un trabajo de vinilado |
-| `img/vinilado-2.webp` | Detalle del acabado o aplicación |
+| Carpeta | Nombre exacto del archivo | Contenido |
+|---|---|---|
+| `img/antesdespues/` | `antesVinilo.webp` | Vehículo antes de vinilar |
+| `img/antesdespues/` | `despuesVinilo.webp` | El mismo vehículo después de vinilar |
+| `img/` | `vinilado-1.webp` | Foto principal de un trabajo de vinilado |
+| `img/` | `vinilado-2.webp` | Otra foto del trabajo: detalle o aplicación |
 
-Recomendación: fotos de 1200–1600 px, mismo encuadre en comparadores; logotipos con transparencia. Las fotos opcionales se muestran automáticamente al subirlas. Vinilado se ofrece con presupuesto personalizado, sin inventar tarifas.
+Usa formato WebP. Para el antes/después, procura fotografiar el mismo vehículo desde el mismo ángulo y distancia. Ejemplo: `img/antesdespues/antesVinilo.webp`. Las imágenes opcionales aparecen automáticamente al añadir los archivos con esos nombres exactos. El servicio mantiene el precio como presupuesto personalizado.
 
 ## Selección incorporada desde Drive
 
